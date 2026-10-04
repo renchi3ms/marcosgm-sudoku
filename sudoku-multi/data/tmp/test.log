@@ -1,0 +1,67 @@
+Sudoku carregat (índex 6 de 10):
+  puzzle   = 001000397000070000500000020710300400003040006600850200942680003807029060005000802
+  solution = 421568397396274185578913624719352468283149576634857219942681753857429361165734892
+Servidor WebSocket engegat al port: 4123
+Client connectat (esperant hello): /127.0.0.1:33146
+[client] open
+Client connectat: Mario
+[client] recv type=puzzle
+[client] puzzle rebut: 001000397000070000500000020710300400003040006600850200942680003807029060005000802
+[client] recv type=broadcast
+[client] enviats 49 encerts; esperant 'reset' ...
+[client] recv type=broadcast
+[client] recv type=broadcast
+Sudoku completat: nou sudoku en 2 s
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+[client] recv type=broadcast
+Sudoku carregat (índex 0 de 10):
+  puzzle   = 070012596406500023020030100200060780091700602000900000004308000040630500080070060
+  solution = 378412596416597823925836174239164785891753642657984231164358297742639518583271469
+[client] recv type=reset
+PASS: s'ha rebut 'reset' despres de completar el sudoku
+Client desconnectat: Mario

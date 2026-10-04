@@ -1,0 +1,64 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "ieti-agents": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "IETI Agents",
+      "options": {
+        "baseURL": "https://agents.ieti.site/v1",
+        "apiKey": "{file:.secrets/agents_server_key}",
+        "timeout": 900000,
+        "chunkTimeout": 600000
+      },
+      "models": {
+        "Qwen36": {
+          "limit": {
+            "context": 75000,
+            "output": 8192
+          },
+          "tool_call": true,
+          "reasoning": true,
+          "interleaved": {
+            "field": "reasoning_content"
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "variants": {
+            "none": {
+              "reasoningEffort": "none"
+            },
+            "minimal": {
+              "disabled": true
+            },
+            "low": {
+              "reasoningEffort": "low"
+            },
+            "medium": {
+              "reasoningEffort": "medium"
+            },
+            "high": {
+              "disabled": true
+            },
+            "xhigh": {
+              "reasoningEffort": "xhigh"
+            },
+            "max": {
+              "disabled": true
+            }
+          },
+          "options": {
+            "reasoningEffort": "low"
+          }
+        }
+      }
+    }
+  },
+  "model": "ieti-agents/Qwen36"
+}
