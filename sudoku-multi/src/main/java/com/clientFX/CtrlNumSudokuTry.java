@@ -1,4 +1,4 @@
-package com.server;
+package com.clientFX;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.TextField;
